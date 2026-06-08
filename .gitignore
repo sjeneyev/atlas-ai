@@ -1,0 +1,22 @@
+# dependencies
+**/node_modules/
+
+# builds
+**/dist/
+atlas-web/.angular/
+
+# env / secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# firebase
+.firebase/
+**/firebase-debug.log
+
+# logs / os
+*.log
+.DS_Store
+
+# design handoff bundle (not part of the deployable apps)
+design_download/
